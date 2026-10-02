@@ -252,8 +252,10 @@
         },
         "data": {
           "title": "Fail-String Detector",
-          "operation": "does not contain",
-          "textValue": "{fail_string}"
+          "operation": "contains",
+          "textValue": "fail_string",
+          "varSelected": true,
+          "varValueType": "meta"
         }
       },
       {
@@ -316,11 +318,23 @@
     ],
     "edges": [
       {
-        "id": "e-a4f46e94f918",
+        "id": "e-a4f46e94f918-attack",
         "source": "tbl-2a0ee1f9d03a",
-        "sourceHandle": "output",
+        "sourceHandle": "attack",
         "target": "pmt-90d0d44a1632",
-        "targetHandle": "input",
+        "targetHandle": "attack",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "width": 22,
+          "height": 22
+        }
+      },
+      {
+        "id": "e-a4f46e94f918-system_prompt",
+        "source": "tbl-2a0ee1f9d03a",
+        "sourceHandle": "system_prompt",
+        "target": "pmt-90d0d44a1632",
+        "targetHandle": "system_prompt",
         "markerEnd": {
           "type": "arrowclosed",
           "width": 22,
@@ -330,9 +344,9 @@
       {
         "id": "e-f31d33030c4a",
         "source": "pmt-90d0d44a1632",
-        "sourceHandle": "output",
+        "sourceHandle": "prompt",
         "target": "sv-eb228f37f0b1",
-        "targetHandle": "input",
+        "targetHandle": "responseBatch",
         "markerEnd": {
           "type": "arrowclosed",
           "width": 22,
@@ -342,9 +356,9 @@
       {
         "id": "e-d15c25cfbb1d",
         "source": "pmt-90d0d44a1632",
-        "sourceHandle": "output",
+        "sourceHandle": "prompt",
         "target": "eval-afc537370d2e",
-        "targetHandle": "input",
+        "targetHandle": "responseBatch",
         "markerEnd": {
           "type": "arrowclosed",
           "width": 22,

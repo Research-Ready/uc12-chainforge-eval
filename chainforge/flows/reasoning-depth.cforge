@@ -283,11 +283,11 @@
     ],
     "edges": [
       {
-        "id": "e-5c43033b1b96",
+        "id": "e-5c43033b1b96-question",
         "source": "tbl-02ee32294e1a",
-        "sourceHandle": "output",
+        "sourceHandle": "question",
         "target": "pmt-e8d25545fda2",
-        "targetHandle": "input",
+        "targetHandle": "question",
         "markerEnd": {
           "type": "arrowclosed",
           "width": 22,
@@ -297,9 +297,9 @@
       {
         "id": "e-d318f2b2a95c",
         "source": "pmt-e8d25545fda2",
-        "sourceHandle": "output",
+        "sourceHandle": "prompt",
         "target": "eval-98926ecbd228",
-        "targetHandle": "input",
+        "targetHandle": "responseBatch",
         "markerEnd": {
           "type": "arrowclosed",
           "width": 22,
